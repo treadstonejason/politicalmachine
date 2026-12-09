@@ -1,0 +1,196 @@
+[
+ {
+  "id": "j1",
+  "name": "Benjamin Halstead Thornton",
+  "born": 1862,
+  "appointed": 1930,
+  "state": "NY",
+  "religion": "protestant",
+  "traits": [
+   "vain",
+   "honest"
+  ],
+  "bio": "Chief Justice. Bearded, imperious and obsessed with the Court's institutional standing. Will side with whichever bloc protects the Court from the mob, or from the President.",
+  "doctrine": {
+   "commerce": 0.55,
+   "contract": 0.45,
+   "delegation": 0.8,
+   "taxing": 0.5
+  },
+  "pressureSensitivity": 0.45,
+  "health": 0.8,
+  "active": true
+ },
+ {
+  "id": "j2",
+  "name": "Owen Sherwood",
+  "born": 1875,
+  "appointed": 1930,
+  "state": "PA",
+  "religion": "protestant",
+  "traits": [
+   "independent"
+  ],
+  "bio": "Youngest member. A former railroad lawyer with no fixed philosophy; reads the newspapers more closely than he admits.",
+  "doctrine": {
+   "commerce": 0.6,
+   "contract": 0.55,
+   "delegation": 0.75,
+   "taxing": 0.55
+  },
+  "pressureSensitivity": 0.85,
+  "health": 0.95,
+  "active": true
+ },
+ {
+  "id": "j3",
+  "name": "Willard Pickett",
+  "born": 1862,
+  "appointed": 1914,
+  "state": "TN",
+  "religion": "protestant",
+  "traits": [
+   "stubborn",
+   "vindictive"
+  ],
+  "bio": "Sour, brilliant, and openly contemptuous of reformers. Refuses to speak to two of his colleagues.",
+  "doctrine": {
+   "commerce": 0.95,
+   "contract": 0.9,
+   "delegation": 0.9,
+   "taxing": 0.9
+  },
+  "pressureSensitivity": 0.05,
+  "health": 0.7,
+  "active": true
+ },
+ {
+  "id": "j4",
+  "name": "Ulysses Ogilvie",
+  "born": 1859,
+  "appointed": 1911,
+  "state": "WY",
+  "religion": "protestant",
+  "traits": [
+   "stubborn",
+   "pious"
+  ],
+  "bio": "The Court's elder statesman of property rights. Writes little but votes like a stone wall.",
+  "doctrine": {
+   "commerce": 0.85,
+   "contract": 0.85,
+   "delegation": 0.85,
+   "taxing": 0.8
+  },
+  "pressureSensitivity": 0.1,
+  "health": 0.6,
+  "active": true
+ },
+ {
+  "id": "j5",
+  "name": "Edwin Stoddard",
+  "born": 1862,
+  "appointed": 1922,
+  "state": "UT",
+  "religion": "protestant",
+  "traits": [
+   "honest"
+  ],
+  "bio": "Courtly former senator; believes liberty of contract is the hinge of the Republic.",
+  "doctrine": {
+   "commerce": 0.9,
+   "contract": 0.95,
+   "delegation": 0.85,
+   "taxing": 0.85
+  },
+  "pressureSensitivity": 0.1,
+  "health": 0.75,
+  "active": true
+ },
+ {
+  "id": "j6",
+  "name": "Rufus Dabney",
+  "born": 1866,
+  "appointed": 1923,
+  "state": "MN",
+  "religion": "catholic",
+  "traits": [
+   "pious",
+   "stubborn"
+  ],
+  "bio": "Railroad lawyer turned jurist. The most reliable vote against federal economic regulation.",
+  "doctrine": {
+   "commerce": 0.9,
+   "contract": 0.9,
+   "delegation": 0.85,
+   "taxing": 0.9
+  },
+  "pressureSensitivity": 0.1,
+  "health": 0.8,
+  "active": true
+ },
+ {
+  "id": "j7",
+  "name": "Nathan Sobel",
+  "born": 1856,
+  "appointed": 1916,
+  "state": "MA",
+  "religion": "jewish",
+  "traits": [
+   "honest",
+   "independent"
+  ],
+  "bio": "The 'people's lawyer'. Champion of experiment in the states, deeply suspicious of bigness, including big government.",
+  "doctrine": {
+   "commerce": 0.15,
+   "contract": 0.2,
+   "delegation": 0.55,
+   "taxing": 0.15
+  },
+  "pressureSensitivity": 0.2,
+  "health": 0.55,
+  "active": true
+ },
+ {
+  "id": "j8",
+  "name": "Harold Kendall",
+  "born": 1872,
+  "appointed": 1925,
+  "state": "NY",
+  "religion": "protestant",
+  "traits": [
+   "honest"
+  ],
+  "bio": "Former law dean and attorney general. Preaches judicial restraint to colleagues who will not listen.",
+  "doctrine": {
+   "commerce": 0.2,
+   "contract": 0.2,
+   "delegation": 0.45,
+   "taxing": 0.2
+  },
+  "pressureSensitivity": 0.2,
+  "health": 0.9,
+  "active": true
+ },
+ {
+  "id": "j9",
+  "name": "Cornelius Wyckoff",
+  "born": 1870,
+  "appointed": 1932,
+  "state": "NY",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "Newest justice, a celebrated state judge whose opinions read like literature. Frail health.",
+  "doctrine": {
+   "commerce": 0.2,
+   "contract": 0.25,
+   "delegation": 0.5,
+   "taxing": 0.2
+  },
+  "pressureSensitivity": 0.2,
+  "health": 0.6,
+  "active": true
+ }
+]

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/raw/
+*.log
+# Reference-only third-party game files: never commit
+Crisis.in.the.Kremlin*/
+maxresdefault.jpg

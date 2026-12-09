@@ -1,0 +1,132 @@
+[
+ {
+  "id": "b1",
+  "name": "Cornelius Mulvaney",
+  "nickname": "Con",
+  "city": "New York City",
+  "state": "NY",
+  "machine": "the Manhattan Democratic Association",
+  "party": "D",
+  "power": 0.75,
+  "stance": -0.1,
+  "greed": 0.8,
+  "religion": "catholic",
+  "traits": [
+   "corrupt",
+   "dealmaker"
+  ],
+  "bio": "Grand sachem of the Hall. Backed the President's rival at the convention and is waiting to see whether he will be punished or bought.",
+  "born": 1871
+ },
+ {
+  "id": "b2",
+  "name": "Dennis Hanrahan",
+  "city": "Chicago",
+  "state": "IL",
+  "machine": "the Cook County Democratic Organization",
+  "party": "D",
+  "power": 0.85,
+  "stance": 0.3,
+  "greed": 0.7,
+  "religion": "catholic",
+  "traits": [
+   "dealmaker",
+   "loyal"
+  ],
+  "bio": "Runs Chicago from a back room above a funeral parlor. Delivers votes the way a milkman delivers milk.",
+  "born": 1881
+ },
+ {
+  "id": "b3",
+  "name": "Francis X. Galvin",
+  "nickname": "Frank",
+  "city": "Jersey City",
+  "state": "NJ",
+  "machine": "the Hudson County Organization",
+  "party": "D",
+  "power": 0.8,
+  "stance": 0.1,
+  "greed": 0.9,
+  "religion": "catholic",
+  "traits": [
+   "corrupt",
+   "vindictive"
+  ],
+  "bio": "Mayor-for-life. 'I am the law' is not a joke in Jersey City.",
+  "born": 1882
+ },
+ {
+  "id": "b4",
+  "name": "Edmund Concannon",
+  "nickname": "Big Ed",
+  "city": "Kansas City",
+  "state": "MO",
+  "machine": "the Jackson County Democratic Club",
+  "party": "D",
+  "power": 0.8,
+  "stance": 0.25,
+  "greed": 0.85,
+  "religion": "catholic",
+  "traits": [
+   "dealmaker",
+   "drinker"
+  ],
+  "bio": "Cement contractor and kingmaker. Owns a racetrack, a judge or two, and a promising young county administrator.",
+  "born": 1885
+ },
+ {
+  "id": "b5",
+  "name": "Michael Corcoran",
+  "city": "Boston",
+  "state": "MA",
+  "machine": "the Boston ward organization",
+  "party": "D",
+  "power": 0.55,
+  "stance": 0,
+  "greed": 0.7,
+  "religion": "catholic",
+  "traits": [
+   "orator",
+   "vain"
+  ],
+  "bio": "Silver-tongued former mayor who thinks he deserves a cabinet seat.",
+  "born": 1879
+ },
+ {
+  "id": "b6",
+  "name": "Josiah Pemberton",
+  "city": "Philadelphia",
+  "state": "PA",
+  "machine": "the Philadelphia Republican Organization",
+  "party": "R",
+  "power": 0.7,
+  "stance": -0.6,
+  "greed": 0.8,
+  "religion": "protestant",
+  "traits": [
+   "corrupt",
+   "stubborn"
+  ],
+  "bio": "Head of the last great Republican machine in America. The landslide did not reach his wards.",
+  "born": 1875
+ },
+ {
+  "id": "b7",
+  "name": "Leonidas Tolliver",
+  "nickname": "Mister Lee",
+  "city": "Memphis",
+  "state": "TN",
+  "machine": "the Shelby County Organization",
+  "party": "D",
+  "power": 0.7,
+  "stance": 0.2,
+  "greed": 0.6,
+  "religion": "protestant",
+  "traits": [
+   "stubborn",
+   "loyal"
+  ],
+  "bio": "Votes the county as a block, Black voters included, and expects federal projects in return.",
+  "born": 1886
+ }
+]

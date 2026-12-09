@@ -1,0 +1,50 @@
+[
+  {
+    "id": "farmers", "name": "Farmers", "demLean": 0.58, "turnout": 0.65,
+    "ideal": {"econ": -0.15, "race": 0.1, "foreign": 0.5, "culture": -0.5},
+    "leverPrefs": {"farmSupport": 0.9, "mortgageRelief": 0.6, "silverInflation": 0.5, "goldOff": 0.4, "reliefSpending": 0.05, "publicWorks": 0.04, "industrialCodes": -0.3, "laborRights": -0.1, "tariffCut": 0.1, "publicPower": 0.4, "spendingCuts": -0.05, "repealProhibition": -0.2, "oldAgePensions": 0.2, "depositInsurance": 0.3, "bankReorganization": 0.4, "veteransBonus": 0.2, "martialPowers": -0.3},
+    "econ": {"unemployment": 0.2, "farmPrices": 1.0, "prices": 0.1, "stocks": 0.0, "banks": 0.5}
+  },
+  {
+    "id": "southern_whites", "name": "White Southerners", "demLean": 0.90, "turnout": 0.28,
+    "ideal": {"econ": 0.0, "race": 0.9, "foreign": -0.1, "culture": -0.6},
+    "leverPrefs": {"farmSupport": 0.7, "mortgageRelief": 0.4, "reliefSpending": 0.06, "publicWorks": 0.06, "publicPower": 0.5, "antiLynching": -1.2, "laborRights": -0.2, "repealProhibition": -0.1, "tariffCut": 0.3, "oldAgePensions": 0.2, "bankReorganization": 0.4, "depositInsurance": 0.3, "veteransBonus": 0.2, "silverInflation": 0.3, "goldOff": 0.2, "martialPowers": -0.4},
+    "econ": {"unemployment": 0.2, "farmPrices": 0.8, "prices": 0.0, "stocks": 0.0, "banks": 0.4}
+  },
+  {
+    "id": "black_americans", "name": "Black Americans", "demLean": 0.28, "turnout": 0.45,
+    "ideal": {"econ": -0.5, "race": -1.0, "foreign": 0.0, "culture": 0.0},
+    "leverPrefs": {"reliefSpending": 0.15, "publicWorks": 0.1, "youthCorps": 0.3, "antiLynching": 1.5, "farmSupport": -0.3, "laborRights": 0.2, "oldAgePensions": 0.3, "unemploymentInsurance": 0.3, "martialPowers": -0.5},
+    "econ": {"unemployment": 0.7, "farmPrices": 0.1, "prices": 0.0, "stocks": 0.0, "banks": 0.2}
+  },
+  {
+    "id": "workers", "name": "Industrial Workers", "demLean": 0.60, "turnout": 0.55,
+    "ideal": {"econ": -0.5, "race": 0.0, "foreign": 0.2, "culture": 0.2},
+    "leverPrefs": {"reliefSpending": 0.12, "publicWorks": 0.12, "youthCorps": 0.3, "laborRights": 1.0, "industrialCodes": 0.3, "unemploymentInsurance": 0.7, "oldAgePensions": 0.5, "repealProhibition": 0.3, "spendingCuts": -0.08, "taxHike": 0.05, "bankReorganization": 0.4, "depositInsurance": 0.6, "veteransBonus": 0.3, "farmSupport": -0.1, "martialPowers": -0.6},
+    "econ": {"unemployment": 1.0, "farmPrices": -0.1, "prices": -0.2, "stocks": 0.0, "banks": 0.5}
+  },
+  {
+    "id": "catholic_ethnics", "name": "Catholic Ethnics", "demLean": 0.75, "turnout": 0.6,
+    "ideal": {"econ": -0.4, "race": 0.1, "foreign": 0.1, "culture": 0.8},
+    "leverPrefs": {"reliefSpending": 0.12, "publicWorks": 0.1, "youthCorps": 0.2, "laborRights": 0.8, "industrialCodes": 0.2, "unemploymentInsurance": 0.5, "oldAgePensions": 0.5, "repealProhibition": 0.8, "spendingCuts": -0.06, "bankReorganization": 0.4, "depositInsurance": 0.6, "veteransBonus": 0.2, "martialPowers": -0.4},
+    "econ": {"unemployment": 0.9, "farmPrices": -0.1, "prices": -0.1, "stocks": 0.0, "banks": 0.5}
+  },
+  {
+    "id": "jewish", "name": "Jewish Voters", "demLean": 0.80, "turnout": 0.7,
+    "ideal": {"econ": -0.5, "race": -0.5, "foreign": -0.6, "culture": 0.8},
+    "leverPrefs": {"reliefSpending": 0.1, "publicWorks": 0.08, "laborRights": 0.6, "securitiesReg": 0.3, "oldAgePensions": 0.4, "unemploymentInsurance": 0.5, "repealProhibition": 0.4, "tariffCut": 0.3, "antiLynching": 0.3, "martialPowers": -0.8},
+    "econ": {"unemployment": 0.7, "farmPrices": 0.0, "prices": 0.0, "stocks": 0.2, "banks": 0.5}
+  },
+  {
+    "id": "middle_class", "name": "Middle Class", "demLean": 0.45, "turnout": 0.7,
+    "ideal": {"econ": 0.2, "race": 0.2, "foreign": 0.3, "culture": -0.1},
+    "leverPrefs": {"depositInsurance": 0.9, "bankReorganization": 0.6, "mortgageRelief": 0.6, "securitiesReg": 0.3, "spendingCuts": 0.05, "taxHike": -0.05, "reliefSpending": 0.02, "publicWorks": 0.03, "youthCorps": 0.2, "laborRights": -0.2, "goldOff": -0.2, "silverInflation": -0.4, "oldAgePensions": 0.4, "martialPowers": -0.8},
+    "econ": {"unemployment": 0.5, "farmPrices": 0.0, "prices": 0.0, "stocks": 0.3, "banks": 0.8}
+  },
+  {
+    "id": "business", "name": "Business & Professionals", "demLean": 0.28, "turnout": 0.8,
+    "ideal": {"econ": 0.8, "race": 0.2, "foreign": 0.0, "culture": 0.2},
+    "leverPrefs": {"spendingCuts": 0.15, "taxHike": -0.25, "securitiesReg": -0.5, "laborRights": -1.0, "industrialCodes": 0.3, "goldOff": -0.5, "silverInflation": -0.6, "reliefSpending": -0.06, "publicWorks": -0.02, "publicPower": -0.8, "bankReorganization": 0.6, "depositInsurance": -0.1, "repealProhibition": 0.3, "oldAgePensions": -0.3, "unemploymentInsurance": -0.4, "veteransBonus": -0.3, "martialPowers": -0.5},
+    "econ": {"unemployment": 0.2, "farmPrices": 0.0, "prices": 0.1, "stocks": 0.8, "banks": 0.6}
+  }
+]

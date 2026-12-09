@@ -1,0 +1,671 @@
+{
+ "relations": [
+  {
+   "a": "h02h",
+   "b": "h09b",
+   "kind": "feud",
+   "since": 1920,
+   "reason": "an insult on the floor"
+  },
+  {
+   "a": "h095",
+   "b": "h01i",
+   "kind": "feud",
+   "since": 1921,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h0co",
+   "b": "h02h",
+   "kind": "ally",
+   "since": 1921,
+   "reason": "co-sponsored farm relief in 1928"
+  },
+  {
+   "a": "h004",
+   "b": "h06g",
+   "kind": "ally",
+   "since": 1922,
+   "reason": "law partners before politics"
+  },
+  {
+   "a": "h0cj",
+   "b": "h04g",
+   "kind": "ally",
+   "since": 1923,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h0dn",
+   "b": "h041",
+   "kind": "feud",
+   "since": 1923,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h08p",
+   "b": "h04c",
+   "kind": "feud",
+   "since": 1924,
+   "reason": "a bitter primary fight"
+  },
+  {
+   "a": "h00h",
+   "b": "h00j",
+   "kind": "feud",
+   "since": 1924,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h00h",
+   "b": "h00i",
+   "kind": "ally",
+   "since": 1924,
+   "reason": "law partners before politics"
+  },
+  {
+   "a": "s02c",
+   "b": "s07b",
+   "kind": "feud",
+   "since": 1925,
+   "reason": "the 1928 convention fight over Prohibition"
+  },
+  {
+   "a": "h0b2",
+   "b": "h0aw",
+   "kind": "ally",
+   "since": 1925,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h00i",
+   "b": "h05b",
+   "kind": "feud",
+   "since": 1925,
+   "reason": "a divorce scandal one leaked about the other"
+  },
+  {
+   "a": "s04p",
+   "b": "s0cb",
+   "kind": "feud",
+   "since": 1926,
+   "reason": "a dam project that went to the wrong district"
+  },
+  {
+   "a": "s0c4",
+   "b": "s051",
+   "kind": "feud",
+   "since": 1926,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h0dy",
+   "b": "h0bp",
+   "kind": "feud",
+   "since": 1927,
+   "reason": "a divorce scandal one leaked about the other"
+  },
+  {
+   "a": "h00p",
+   "b": "h07x",
+   "kind": "feud",
+   "since": 1927,
+   "reason": "an insult on the floor"
+  },
+  {
+   "a": "h09i",
+   "b": "h089",
+   "kind": "feud",
+   "since": 1927,
+   "reason": "a divorce scandal one leaked about the other"
+  },
+  {
+   "a": "h00t",
+   "b": "h0dj",
+   "kind": "ally",
+   "since": 1927,
+   "reason": "served together in France"
+  },
+  {
+   "a": "h03e",
+   "b": "h013",
+   "kind": "feud",
+   "since": 1928,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h05a",
+   "b": "h0c2",
+   "kind": "feud",
+   "since": 1928,
+   "reason": "a divorce scandal one leaked about the other"
+  },
+  {
+   "a": "h0cw",
+   "b": "h080",
+   "kind": "feud",
+   "since": 1928,
+   "reason": "a dam project that went to the wrong district"
+  },
+  {
+   "a": "h04n",
+   "b": "h080",
+   "kind": "feud",
+   "since": 1928,
+   "reason": "an insult on the floor"
+  },
+  {
+   "a": "h096",
+   "b": "h069",
+   "kind": "feud",
+   "since": 1928,
+   "reason": "a divorce scandal one leaked about the other"
+  },
+  {
+   "a": "h08j",
+   "b": "h0dr",
+   "kind": "feud",
+   "since": 1928,
+   "reason": "a disputed federal judgeship"
+  },
+  {
+   "a": "h04g",
+   "b": "h07p",
+   "kind": "feud",
+   "since": 1929,
+   "reason": "a bitter primary fight"
+  },
+  {
+   "a": "h08a",
+   "b": "h06r",
+   "kind": "feud",
+   "since": 1929,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h09w",
+   "b": "h0dn",
+   "kind": "ally",
+   "since": 1929,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h056",
+   "b": "h07w",
+   "kind": "feud",
+   "since": 1929,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h01v",
+   "b": "h06f",
+   "kind": "ally",
+   "since": 1929,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h06r",
+   "b": "h098",
+   "kind": "ally",
+   "since": 1930,
+   "reason": "share a boarding house in Washington"
+  },
+  {
+   "a": "h06r",
+   "b": "h09m",
+   "kind": "ally",
+   "since": 1930,
+   "reason": "served together in France"
+  },
+  {
+   "a": "h03r",
+   "b": "h0ck",
+   "kind": "feud",
+   "since": 1931,
+   "reason": "the 1928 convention fight over Prohibition"
+  },
+  {
+   "a": "h02h",
+   "b": "h07t",
+   "kind": "feud",
+   "since": 1931,
+   "reason": "a dam project that went to the wrong district"
+  },
+  {
+   "a": "h083",
+   "b": "h0bv",
+   "kind": "ally",
+   "since": 1931,
+   "reason": "share a boarding house in Washington"
+  },
+  {
+   "a": "s028",
+   "b": "s04p",
+   "kind": "ally",
+   "since": 1931,
+   "reason": "co-sponsored farm relief in 1928"
+  },
+  {
+   "a": "h0ap",
+   "b": "h067",
+   "kind": "feud",
+   "since": 1931,
+   "reason": "a disputed federal judgeship"
+  },
+  {
+   "a": "h05n",
+   "b": "h056",
+   "kind": "feud",
+   "since": 1931,
+   "reason": "a dam project that went to the wrong district"
+  },
+  {
+   "a": "h093",
+   "b": "h0b5",
+   "kind": "ally",
+   "since": 1931,
+   "reason": "served together in France"
+  },
+  {
+   "a": "h06e",
+   "b": "h0cd",
+   "kind": "feud",
+   "since": 1932,
+   "reason": "an insult on the floor"
+  },
+  {
+   "a": "h09i",
+   "b": "h07d",
+   "kind": "ally",
+   "since": 1932,
+   "reason": "law partners before politics"
+  },
+  {
+   "a": "h089",
+   "b": "h03l",
+   "kind": "ally",
+   "since": 1932,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h0bu",
+   "b": "h03y",
+   "kind": "feud",
+   "since": 1932,
+   "reason": "the 1928 convention fight over Prohibition"
+  },
+  {
+   "a": "s0dh",
+   "b": "s0cq",
+   "kind": "ally",
+   "since": 1932,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h06i",
+   "b": "h009",
+   "kind": "feud",
+   "since": 1932,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h0a9",
+   "b": "h0cd",
+   "kind": "feud",
+   "since": 1932,
+   "reason": "a bank failure that ruined one of their backers"
+  },
+  {
+   "a": "h0ds",
+   "b": "h01a",
+   "kind": "ally",
+   "since": 1932,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h0bj",
+   "b": "h07w",
+   "kind": "ally",
+   "since": 1932,
+   "reason": "led the fight against the sales tax in 1932"
+  },
+  {
+   "a": "h07p",
+   "b": "h0bn",
+   "kind": "ally",
+   "since": 1932,
+   "reason": "law partners before politics"
+  },
+  {
+   "a": "h064",
+   "b": "h0dp",
+   "kind": "feud",
+   "since": 1932,
+   "reason": "the 1928 convention fight over Prohibition"
+  },
+  {
+   "a": "h004",
+   "b": "h002",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "s00d",
+   "b": "h00c",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h013",
+   "b": "h00x",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h00p",
+   "b": "h011",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h013",
+   "b": "h014",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h033",
+   "b": "h02n",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h033",
+   "b": "h02s",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h033",
+   "b": "h031",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h04c",
+   "b": "h047",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h059",
+   "b": "h05d",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h05o",
+   "b": "h05y",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h084",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h087",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h08b",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h08e",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h08g",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h08k",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h08l",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h08n",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h08w",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h08f",
+   "b": "h092",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h0aw",
+   "b": "h0ax",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h0cd",
+   "b": "h0ce",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h0dx",
+   "b": "h0e1",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h0e8",
+   "b": "h0e7",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  },
+  {
+   "a": "h0e8",
+   "b": "h0e9",
+   "kind": "mentor",
+   "since": 1933,
+   "reason": "state delegation dean"
+  }
+ ],
+ "events": [
+  {
+   "year": 1927,
+   "text": "Cyrus E. Spurlock and Oliver E. Slocum: alliance formed: served together in France."
+  },
+  {
+   "year": 1928,
+   "text": "Amos M. Quigley and Silas S. Radford: feud begins over a divorce scandal one leaked about the other."
+  },
+  {
+   "year": 1928,
+   "text": "Chauncey Ferguson and Elbert Lowell: feud begins over a dam project that went to the wrong district."
+  },
+  {
+   "year": 1928,
+   "text": "Former Governor Michael A. Doherty, the first Catholic nominee, is crushed in the presidential race; the South splits over Prohibition and religion."
+  },
+  {
+   "year": 1929,
+   "text": "The stock market collapses in October."
+  },
+  {
+   "year": 1932,
+   "text": "Bjorn U. Fjelstad and Forrest A. Ramsay: alliance formed: led the fight against the sales tax in 1932."
+  },
+  {
+   "year": 1932,
+   "text": "Walter P. Blevins and Elbert L. Stoddard: feud begins over a bank failure that ruined one of their backers."
+  },
+  {
+   "year": 1932,
+   "text": "Vaclav X. Dvorak and Nils Thorsen: feud begins over a bank failure that ruined one of their backers."
+  },
+  {
+   "year": 1932,
+   "text": "Chauncey D. Hammond and Warren Tedesco: alliance formed: led the fight against the sales tax in 1932."
+  },
+  {
+   "year": 1932,
+   "text": "Veterans demanding their bonus are driven from Washington by troops and tear gas."
+  },
+  {
+   "year": 1932,
+   "text": "Governor Elias Hartwell Vance of Ohio wins the Democratic nomination on the fourth ballot after Speaker Lyman T. Pettigrew releases his delegates in exchange for the vice presidency."
+  },
+  {
+   "year": 1932,
+   "text": "Elias Hartwell Vance defeats President Josiah P. Whitcombe in a landslide."
+  },
+  {
+   "year": 1933,
+   "text": "February: bank panic spreads from Michigan; governors declare bank holidays in state after state."
+  }
+ ],
+ "conventionRivals": {
+  "h001": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h00o": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h00w": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h00x": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h013": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h014": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h01k": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s01m": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s01w": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h02g": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02j": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02m": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02p": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02q": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02s": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02u": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02w": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h02y": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h031": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h033": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s035": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h04i": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h04j": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h04v": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h04y": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h04z": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h050": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s052": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h055": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05d": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s05j": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05l": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05q": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05r": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05s": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05t": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05v": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h05w": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h06f": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "s06l": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h07m": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h07o": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h07q": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h07w": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h084": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h086": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h087": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h088": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h08d": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h08g": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h08k": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h08u": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h08z": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h096": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h098": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s09c": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s09d": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h09g": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h09w": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h09y": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0a1": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0a4": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0a8": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0ac": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0ae": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0ag": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "s0ak": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0b4": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0b5": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0b9": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0bh": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0bo": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0bt": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0bv": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0bw": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0c1": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0c2": "Former Governor Michael A. Doherty (the 1928 nominee)",
+  "h0co": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h0d2": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "s0de": "Speaker-turned-Vice President Lyman T. Pettigrew",
+  "h0dp": "Speaker-turned-Vice President Lyman T. Pettigrew"
+ },
+ "people": {
+  "vicePresident": "Lyman T. Pettigrew",
+  "formerPresident": "Josiah P. Whitcombe",
+  "rival1928": "Michael A. Doherty"
+ }
+}

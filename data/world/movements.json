@@ -1,0 +1,234 @@
+[
+ {
+  "id": "mv_wealth",
+  "name": "Common Fortune Society",
+  "kind": "share_wealth",
+  "leaderId": "s04o",
+  "leader": {
+   "id": "s04o",
+   "name": "Gaston Lemoyne Broussard",
+   "state": "LA",
+   "born": 1893,
+   "religion": "catholic",
+   "traits": [
+    "orator",
+    "ambitious",
+    "vindictive",
+    "corrupt"
+   ],
+   "bio": "40-year-old lawyer and former governor who paved half of Louisiana and owns the other half. Built a statewide machine on free schoolbooks and fear. Backed the President at the 1932 convention and expects to be paid for it. Dreams of the White House himself.",
+   "nickname": "the Bayou Tribune"
+  },
+  "strength": 0.15,
+  "stance": 0.2,
+  "demands": {
+   "taxHike": 1,
+   "oldAgePensions": 0.5,
+   "reliefSpending": 2
+  },
+  "thirdParty": false
+ },
+ {
+  "id": "mv_radio",
+  "name": "League for Social Righteousness",
+  "kind": "radio",
+  "leaderId": "p_priest",
+  "leader": {
+   "id": "p_priest",
+   "name": "Father Ambrose Kilbride",
+   "state": "MI",
+   "born": 1891,
+   "religion": "catholic",
+   "traits": [
+    "orator",
+    "vain",
+    "ambitious"
+   ],
+   "bio": "Radio priest of a Detroit suburb whose Sunday broadcast reaches thirty million. Thunders against bankers and gold; currently calls the President's program 'Christ's own'. That could change."
+  },
+  "strength": 0.12,
+  "stance": 0.5,
+  "demands": {
+   "silverInflation": 1,
+   "goldOff": 1
+  },
+  "thirdParty": false
+ },
+ {
+  "id": "mv_pension",
+  "name": "Golden Years Pension Crusade",
+  "kind": "pension",
+  "leaderId": "p_doctor",
+  "leader": {
+   "id": "p_doctor",
+   "name": "Dr. Elwood Pruitt",
+   "state": "CA",
+   "born": 1867,
+   "religion": "protestant",
+   "traits": [
+    "honest",
+    "stubborn"
+   ],
+   "bio": "Retired country doctor in Long Beach with a simple plan: pay everyone over sixty a pension they must spend within the month. Clubs are spreading like wildfire."
+  },
+  "strength": 0.04,
+  "stance": 0,
+  "demands": {
+   "oldAgePensions": 1.5
+  },
+  "thirdParty": false
+ },
+ {
+  "id": "mv_labor",
+  "name": "Industrial Union Committee",
+  "kind": "labor",
+  "leaderId": "p_miner",
+  "leader": {
+   "id": "p_miner",
+   "name": "Thaddeus Halas",
+   "state": "PA",
+   "born": 1880,
+   "religion": "catholic",
+   "traits": [
+    "orator",
+    "ambitious",
+    "stubborn"
+   ],
+   "bio": "Coal miners' chief with eyebrows like hedgerows. Wants every mass-production worker in one big industrial union and will close the mines to get it.",
+   "nickname": "Big Thad"
+  },
+  "strength": 0.1,
+  "stance": 0.2,
+  "demands": {
+   "laborRights": 1,
+   "unemploymentInsurance": 0.5
+  },
+  "thirdParty": false
+ },
+ {
+  "id": "mv_business",
+  "name": "Constitutional Defense League",
+  "kind": "business",
+  "leaderId": "p_magnate",
+  "leader": {
+   "id": "p_magnate",
+   "name": "Chauncey Wadsworth III",
+   "state": "DE",
+   "born": 1878,
+   "religion": "protestant",
+   "traits": [
+    "vain",
+    "stubborn"
+   ],
+   "bio": "Chemical-fortune heir who funds pamphlets on the sanctity of property. Quietly courting conservative Democrats."
+  },
+  "strength": 0.05,
+  "stance": -0.2,
+  "demands": {
+   "spendingCuts": 1,
+   "laborRights": -1,
+   "taxHike": -1
+  },
+  "thirdParty": false
+ },
+ {
+  "id": "mv_veterans",
+  "name": "Veterans' Bonus March Committee",
+  "kind": "veterans",
+  "leaderId": "p_sergeant",
+  "leader": {
+   "id": "p_sergeant",
+   "name": "Sgt. Walter Tidwell",
+   "state": "OR",
+   "born": 1894,
+   "religion": "protestant",
+   "traits": [
+    "honest",
+    "stubborn"
+   ],
+   "bio": "Unemployed cannery worker and former Marine who led last summer's march on Washington. The marchers remember the tear gas."
+  },
+  "strength": 0.06,
+  "stance": 0,
+  "demands": {
+   "veteransBonus": 1
+  },
+  "thirdParty": false
+ },
+ {
+  "id": "mv_farm",
+  "name": "Farm Holiday League",
+  "kind": "farm_strike",
+  "leaderId": "p_farmer",
+  "leader": {
+   "id": "p_farmer",
+   "name": "Elmer Haugen",
+   "state": "IA",
+   "born": 1870,
+   "religion": "protestant",
+   "traits": [
+    "stubborn",
+    "orator"
+   ],
+   "bio": "Iowa hog farmer who calls for farmers to withhold crops until prices recover. His followers have stopped foreclosure sales with pitchforks."
+  },
+  "strength": 0.08,
+  "stance": 0,
+  "demands": {
+   "farmSupport": 1,
+   "mortgageRelief": 1,
+   "silverInflation": 0.5
+  },
+  "thirdParty": false
+ },
+ {
+  "id": "mv_radical",
+  "name": "Workers' and Farmers' Party",
+  "kind": "radical",
+  "leaderId": "p_radical",
+  "leader": {
+   "id": "p_radical",
+   "name": "Morris Lefkowitz",
+   "state": "NY",
+   "born": 1889,
+   "religion": "jewish",
+   "traits": [
+    "orator",
+    "stubborn"
+   ],
+   "bio": "Garment-district organizer and perennial candidate. Insists the New Order (whatever the President calls it) is capitalism's last bandage."
+  },
+  "strength": 0.03,
+  "stance": -0.5,
+  "demands": {
+   "laborRights": 1,
+   "reliefSpending": 3,
+   "unemploymentInsurance": 1
+  },
+  "thirdParty": true
+ },
+ {
+  "id": "mv_dry",
+  "name": "National Temperance Union",
+  "kind": "dry",
+  "leaderId": "p_bishop",
+  "leader": {
+   "id": "p_bishop",
+   "name": "Bishop Hiram Starkweather",
+   "state": "VA",
+   "born": 1864,
+   "religion": "protestant",
+   "traits": [
+    "pious",
+    "vindictive"
+   ],
+   "bio": "Methodist bishop and the most feared lobbyist of the 1920s. His power is waning but he does not know it yet."
+  },
+  "strength": 0.07,
+  "stance": -0.2,
+  "demands": {
+   "repealProhibition": -1
+  },
+  "thirdParty": false
+ }
+]

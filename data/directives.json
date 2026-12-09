@@ -1,0 +1,57 @@
+[
+  { "id": "bank_holiday", "dept": "treasury", "name": "Proclaim a national bank holiday", "summary": "Close every bank in the country pending inspection, under an old wartime trading law. Sound banks reopen first.", "cost": 0, "once": true,
+    "executive": { "bankReorganization": 0.5 } },
+  { "id": "gold_embargo", "dept": "treasury", "name": "Embargo gold and call in the hoards", "summary": "Stop gold exports and order private gold turned in to the Treasury. The first step off the gold standard.", "cost": 0, "once": true,
+    "executive": { "goldOff": 0.5 }, "shocks": { "business": -0.02, "farmers": 0.02 } },
+  { "id": "impound_funds", "dept": "treasury", "name": "Impound unspent appropriations", "summary": "Hold back money Congress has voted but agencies have not yet spent. Pleases the budget-balancers; slows the programs.", "cost": 2, "cooldown": 26, "weeks": 26,
+    "executive": { "spendingCuts": 0.6 }, "shocks": { "business": 0.04, "workers": -0.04 } },
+
+  { "id": "surplus_purchase", "dept": "agriculture", "name": "Buy up surplus hogs and cotton", "summary": "Federal purchase of surplus stock, given to the relief rolls. Raises farm prices for a season; city papers call it waste.", "cost": 3, "cooldown": 26, "weeks": 20, "scaled": true,
+    "executive": { "farmSupport": 0.15 }, "shocks": { "farmers": 0.05, "middle_class": -0.01 } },
+  { "id": "seed_loans", "dept": "agriculture", "name": "Emergency seed and feed loans", "summary": "Small federal loans to farmers who cannot plant this year's crop.", "cost": 2, "cooldown": 26, "weeks": 26, "scaled": true,
+    "executive": { "mortgageRelief": 0.1 }, "shocks": { "farmers": 0.03 } },
+
+  { "id": "emergency_jobs", "dept": "interior", "name": "Emergency winter jobs", "summary": "Put the jobless to work on roads and schools for the winter, paid from relief funds.", "cost": 5, "once": true,
+    "executive": { "reliefSpending": 0.6 }, "shocks": { "workers": 0.02 } },
+  { "id": "speed_works", "dept": "interior", "name": "Speed up public-works contracts", "summary": "Cut the inspection and bidding delays. Money reaches the ground faster; so do the grafters, unless the Secretary is incorruptible.", "cost": 3, "cooldown": 26, "weeks": 13, "scaled": true,
+    "executive": { "publicWorks": 0.3 }, "shocks": { "workers": 0.02 }, "special": "graft_risk" },
+
+  { "id": "army_camps", "dept": "war", "name": "Have the Army run the work camps", "summary": "Reserve officers organize the young men's conservation camps. Faster enrollment; a few complaints about militarism.", "cost": 1, "once": true, "requiresLever": "youthCorps", "scaled": true,
+    "executive": { "youthCorps": 0.15 }, "escalation": -0.02 },
+  { "id": "troops_standby", "dept": "war", "name": "Put federal troops on standby", "summary": "Move regular Army units near the most disturbed states. Calms the property owners; the workers see it as a threat.", "cost": 2, "cooldown": 26,
+    "flags": { "troopsUsed": 0.2 }, "escalation": 0.02, "shocks": { "workers": -0.03, "business": 0.02 }, "special": "calm_unrest" },
+
+  { "id": "court_brief", "dept": "justice", "name": "Assemble a defense team for the program", "summary": "Detail the best government lawyers to defend your laws before the Supreme Court. Helps in every pending case for half a year.", "cost": 3, "cooldown": 26, "scaled": true,
+    "flags": { "courtBrief": 1 } },
+  { "id": "prosecute_boss", "dept": "justice", "name": "Open a tax case against a hostile boss", "summary": "Federal prosecutors go after the books of the machine boss most hostile to you. Reformers applaud; his congressmen never forget.", "cost": 4, "cooldown": 26,
+    "shocks": { "middle_class": 0.03 }, "special": "prosecute_boss" },
+  { "id": "crime_drive", "dept": "justice", "name": "Launch a national drive against gangsters", "summary": "Federal agents, new crime bills and newsreels. Popular everywhere; costs little.", "cost": 2, "cooldown": 52,
+    "shocks": { "middle_class": 0.03, "farmers": 0.01 }, "escalation": -0.02 },
+
+  { "id": "postmasterships", "dept": "post", "name": "Hand out the postmasterships", "summary": "Fill fourteen thousand post offices with deserving Democrats. Refills the patronage pool; civil-service reformers object.", "cost": 0, "cooldown": 13, "scaled": true,
+    "flags": { "patronagePool": 5 }, "shocks": { "middle_class": -0.01 } },
+  { "id": "mail_contracts", "dept": "post", "name": "Cancel the crooked air-mail contracts", "summary": "Void the mail contracts handed out under the last administration. Reformers cheer; the airlines and their friends do not.", "cost": 2, "once": true,
+    "shocks": { "middle_class": 0.03, "business": -0.04 }, "special": "mail_crashes" },
+
+  { "id": "naval_build", "dept": "navy", "name": "Build cruisers with public-works money", "summary": "Lay down new warships in the shipyards. Jobs on the coasts; Tokyo protests and the peace societies picket.", "cost": 3, "once": true,
+    "executive": { "publicWorks": 0.2 }, "relations": { "japan": -0.15, "uk": 0.03 }, "flags": { "worldTension": 0.02 }, "shocks": { "workers": 0.02 }, "internationalism": 0.3 },
+  { "id": "fleet_pacific", "dept": "navy", "name": "Concentrate the fleet in the Pacific", "summary": "Base the battle fleet on the West Coast and in Hawaii, as a warning to Tokyo.", "cost": 1, "once": true,
+    "relations": { "japan": -0.2, "china": 0.1 }, "flags": { "worldTension": 0.02 }, "internationalism": 0.2 },
+
+  { "id": "recognize_ussr", "dept": "state", "name": "Recognize the Soviet Union", "summary": "Exchange ambassadors with Moscow after sixteen years. Exporters see a market; Catholic and veterans' groups are outraged.", "cost": 4, "once": true,
+    "relations": { "ussr": 0.5, "japan": -0.05 }, "shocks": { "catholic_ethnics": -0.04, "business": 0.02 }, "flags": { "exportBoost": 2 }, "internationalism": 0.4 },
+  { "id": "non_intervention", "dept": "state", "name": "Pledge non-intervention in Latin America", "summary": "Announce that the Marines will not land again in the Caribbean, and withdraw the last garrisons.", "cost": 2, "once": true,
+    "relations": { "latam": 0.4 }, "flags": { "exportBoost": 3 }, "shocks": { "business": -0.01 }, "internationalism": 0.1 },
+  { "id": "trade_mission", "dept": "state", "name": "Send trade missions abroad", "summary": "Commercial attachés hunt for markets for American cotton, wheat and machinery.", "cost": 2, "cooldown": 26, "scaled": true,
+    "flags": { "exportBoost": 2 }, "shocks": { "farmers": 0.01, "business": 0.01 }, "internationalism": 0.15 },
+
+  { "id": "business_council", "dept": "commerce", "name": "Invite industrialists onto an advisory council", "summary": "Give the big employers a formal voice in the administration. Wall Street relaxes a little; labor grumbles.", "cost": 1, "once": true,
+    "flags": { "bizCouncil": 1 }, "shocks": { "business": 0.06, "workers": -0.02 } },
+  { "id": "codes_crackdown", "dept": "commerce", "name": "Enforce the codes against chiselers", "summary": "Prosecute firms that undercut the fair-competition codes on wages and prices.", "cost": 2, "cooldown": 26, "requiresLever": "industrialCodes", "scaled": true,
+    "shocks": { "business": -0.03, "workers": 0.03 } },
+
+  { "id": "mediation_board", "dept": "labor", "name": "Create a federal labor mediation board", "summary": "A standing board to settle strikes before they spread. Fewer strikes, if both sides will come to the table.", "cost": 2, "once": true, "scaled": true,
+    "flags": { "laborBoard": 1 }, "shocks": { "workers": 0.03, "business": -0.01 } },
+  { "id": "employment_service", "dept": "labor", "name": "Expand the federal employment service", "summary": "Open employment offices in every state to match the jobless with work.", "cost": 2, "once": true, "scaled": true,
+    "executive": { "reliefSpending": 0.1 }, "shocks": { "workers": 0.02 } }
+]

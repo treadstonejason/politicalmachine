@@ -1,0 +1,962 @@
+[
+ {
+  "id": "g0es",
+  "name": "Ephraim Cathcart",
+  "born": 1882,
+  "state": "AL",
+  "religion": "protestant",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "51-year-old lawyer from Mobile, Alabama. Served two terms in the state legislature. Swept into the the governor's mansion in the 1932 landslide. Lost his savings when the local bank failed in 1931.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.012,
+   "race": 0.187,
+   "foreign": -0.601,
+   "culture": -0.6
+  },
+  "stance": 0.439,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0et",
+  "name": "Ulysses U. Jernigan",
+  "born": 1883,
+  "state": "AZ",
+  "religion": "protestant",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "50-year-old lawyer from Prescott, Arizona. Served as lieutenant governor. In the the governor's mansion since 1928. Owes his seat to the local organization and knows it.",
+  "party": "D",
+  "ideal": {
+   "econ": 0.014,
+   "race": 0.535,
+   "foreign": 0.104,
+   "culture": -0.121
+  },
+  "stance": 0.176,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0eu",
+  "name": "Hamilton D. Haskell",
+  "born": 1884,
+  "state": "AR",
+  "religion": "protestant",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "49-year-old businessman from Little Rock, Arkansas. Ran the state highway commission. Swept into the the governor's mansion in the 1932 landslide. Survived a bruising primary by fewer than 400 votes.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.158,
+   "race": 0.497,
+   "foreign": -0.405,
+   "culture": -0.85
+  },
+  "stance": 0.149,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0ev",
+  "name": "Elmer K. Vitale",
+  "born": 1880,
+  "state": "CA",
+  "religion": "catholic",
+  "traits": [
+   "pious"
+  ],
+  "bio": "53-year-old farmer from San Diego, California. Served as lieutenant governor. In the the governor's mansion since 1928. Has never missed a roll call.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.183,
+   "race": 0.282,
+   "foreign": 0.167,
+   "culture": -0.011
+  },
+  "stance": 0.149,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0ew",
+  "name": "Magnus E. Fjelstad",
+  "born": 1875,
+  "state": "CO",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "58-year-old newspaper publisher from Colorado Springs, Colorado. Ran the state highway commission. In the the governor's mansion since 1930. Keeps a hunting dog in his office.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.077,
+   "race": -0.282,
+   "foreign": 0.474,
+   "culture": 0.183
+  },
+  "stance": -0.125,
+  "termEnds": 1936
+ },
+ {
+  "id": "g0ex",
+  "name": "Rufus N. Hollis",
+  "born": 1883,
+  "state": "CT",
+  "religion": "protestant",
+  "traits": [
+   "honest"
+  ],
+  "bio": "50-year-old farmer from Bridgeport, Connecticut. Sat on the state supreme court. In the the governor's mansion since 1930. Famous for his white linen suits.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.205,
+   "race": -0.173,
+   "foreign": 0.002,
+   "culture": 0.616
+  },
+  "stance": -0.073,
+  "termEnds": 1936
+ },
+ {
+  "id": "g0ey",
+  "name": "Ulysses Ferguson",
+  "born": 1874,
+  "state": "DE",
+  "religion": "protestant",
+  "traits": [
+   "dealmaker"
+  ],
+  "bio": "59-year-old lawyer from Wilmington, Delaware. Organized the Wilmington farmers' cooperative. In the the governor's mansion since 1928. Survived a bruising primary by fewer than 400 votes.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.491,
+   "race": 0.033,
+   "foreign": 0.025,
+   "culture": 0.358
+  },
+  "stance": -0.619,
+  "termEnds": 1936
+ },
+ {
+  "id": "g0ez",
+  "name": "Warren Q. Faulkner",
+  "born": 1878,
+  "state": "FL",
+  "religion": "protestant",
+  "traits": [
+   "stubborn"
+  ],
+  "bio": "55-year-old farmer from Tampa, Florida. Organized the Tampa farmers' cooperative. In the the governor's mansion since 1930. Answers every letter from home by hand.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.176,
+   "race": 0.513,
+   "foreign": 0.069,
+   "culture": -0.579
+  },
+  "stance": 0.165,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f0",
+  "name": "Leonidas Dunlap",
+  "born": 1876,
+  "state": "GA",
+  "religion": "protestant",
+  "traits": [
+   "vain"
+  ],
+  "bio": "57-year-old lawyer from Macon, Georgia. Sat on the state supreme court. In the the governor's mansion since 1928. Plays poker with half the delegation.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.425,
+   "race": 0.485,
+   "foreign": -0.288,
+   "culture": -0.254
+  },
+  "stance": 0.457,
+  "termEnds": 1936
+ },
+ {
+  "id": "g0f1",
+  "name": "Martin O. Mulvaney",
+  "born": 1888,
+  "state": "ID",
+  "religion": "catholic",
+  "traits": [
+   "dealmaker"
+  ],
+  "bio": "45-year-old newspaper publisher from Boise, Idaho. Was a district judge before entering politics. In the the governor's mansion since 1928. Lost his savings when the local bank failed in 1931.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.159,
+   "race": -0.205,
+   "foreign": 0.598,
+   "culture": -0.109
+  },
+  "stance": -0.483,
+  "termEnds": 1936
+ },
+ {
+  "id": "g0f2",
+  "name": "Matthew Flaherty",
+  "born": 1883,
+  "state": "IL",
+  "religion": "catholic",
+  "traits": [
+   "ambitious"
+  ],
+  "bio": "50-year-old farmer from Peoria, Illinois. Served as lieutenant governor. In the the governor's mansion since 1930. Distrusts Wall Street on principle.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.28,
+   "race": -0.111,
+   "foreign": 0.383,
+   "culture": 0.647
+  },
+  "stance": -0.27,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f3",
+  "name": "Warren N. Harcourt",
+  "born": 1873,
+  "state": "IN",
+  "religion": "protestant",
+  "traits": [
+   "honest"
+  ],
+  "bio": "60-year-old farmer from Evansville, Indiana. Served two terms in the state legislature. Swept into the the governor's mansion in the 1932 landslide. Famous for his white linen suits.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.217,
+   "race": -0.115,
+   "foreign": 0.424,
+   "culture": 0.232
+  },
+  "stance": 0.327,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f4",
+  "name": "Herman Steinbach",
+  "born": 1884,
+  "state": "IA",
+  "religion": "protestant",
+  "traits": [
+   "vain"
+  ],
+  "bio": "49-year-old businessman from Sioux City, Iowa. Served two terms in the state legislature. Swept into the the governor's mansion in the 1932 landslide. Plays poker with half the delegation.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.119,
+   "race": -0.161,
+   "foreign": 0.674,
+   "culture": -0.23
+  },
+  "stance": 0.367,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f5",
+  "name": "Edgar P. Lockhart",
+  "born": 1895,
+  "state": "KS",
+  "religion": "protestant",
+  "traits": [
+   "ambitious"
+  ],
+  "bio": "38-year-old farmer from Topeka, Kansas. Organized the Topeka farmers' cooperative. In the the governor's mansion since 1928. Was once a semi-professional baseball pitcher.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.23,
+   "race": -0.452,
+   "foreign": 0.412,
+   "culture": -0.031
+  },
+  "stance": -0.381,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f6",
+  "name": "Forrest A. Blevins",
+  "born": 1887,
+  "state": "KY",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "46-year-old newspaper publisher from Louisville, Kentucky. Was county prosecutor for six years. In the the governor's mansion since 1930. Survived a bruising primary by fewer than 400 votes.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.134,
+   "race": 0.222,
+   "foreign": -0.103,
+   "culture": 0.105
+  },
+  "stance": 0.252,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f7",
+  "name": "Alcide LeBlanc",
+  "born": 1875,
+  "state": "LA",
+  "religion": "catholic",
+  "traits": [
+   "independent"
+  ],
+  "bio": "58-year-old lawyer from Shreveport, Louisiana. Served in France with the American Expeditionary Forces. In the the governor's mansion since 1930. Keeps a hunting dog in his office.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.301,
+   "race": 0.582,
+   "foreign": -0.227,
+   "culture": 0.211
+  },
+  "stance": 0.167,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f8",
+  "name": "Timothy Corcoran",
+  "born": 1890,
+  "state": "ME",
+  "religion": "catholic",
+  "traits": [
+   "stubborn"
+  ],
+  "bio": "43-year-old businessman from Bangor, Maine. Was county prosecutor for six years. In the the governor's mansion since 1930. Owes his seat to the local organization and knows it.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.435,
+   "race": -0.164,
+   "foreign": -0.184,
+   "culture": -0.233
+  },
+  "stance": -0.331,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0f9",
+  "name": "Pleasant E. McCord",
+  "born": 1878,
+  "state": "MD",
+  "religion": "protestant",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "55-year-old lawyer from Baltimore, Maryland. Was county prosecutor for six years. Swept into the the governor's mansion in the 1932 landslide. Owes his seat to the local organization and knows it.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.41,
+   "race": 0.585,
+   "foreign": 0.3,
+   "culture": 0.364
+  },
+  "stance": -0.038,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fa",
+  "name": "Angelo B. Caruso",
+  "born": 1891,
+  "state": "MA",
+  "religion": "catholic",
+  "traits": [
+   "ambitious"
+  ],
+  "bio": "42-year-old businessman from Springfield, Massachusetts. Organized the Springfield farmers' cooperative. Swept into the the governor's mansion in the 1932 landslide. Rarely speaks on the floor but never forgets a slight.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.144,
+   "race": -0.146,
+   "foreign": -0.019,
+   "culture": 1
+  },
+  "stance": -0.347,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fb",
+  "name": "Bartholomew R. Mulvaney",
+  "born": 1880,
+  "state": "MI",
+  "religion": "catholic",
+  "traits": [
+   "orator"
+  ],
+  "bio": "53-year-old farmer from Flint, Michigan. Was county prosecutor for six years. In the the governor's mansion since 1930. Survived a bruising primary by fewer than 400 votes.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.109,
+   "race": 0.093,
+   "foreign": 0.642,
+   "culture": 0.372
+  },
+  "stance": 0.151,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fc",
+  "name": "Einar Halvorsen",
+  "born": 1893,
+  "state": "MN",
+  "religion": "catholic",
+  "traits": [
+   "stubborn"
+  ],
+  "bio": "Farmer-Labor firebrand and former union organizer. Tells crowds that capitalism is on trial and the verdict is coming.",
+  "party": "FL",
+  "ideal": {
+   "econ": -0.6,
+   "race": -0.3,
+   "foreign": 0.6,
+   "culture": 0.1
+  },
+  "stance": 0.2,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fd",
+  "name": "Walter F. Fentress",
+  "born": 1891,
+  "state": "MS",
+  "religion": "protestant",
+  "traits": [
+   "independent"
+  ],
+  "bio": "42-year-old businessman from Hattiesburg, Mississippi. Ran the state highway commission. In the the governor's mansion since 1930. Known for marathon speeches and a pocket Bible.",
+  "party": "D",
+  "ideal": {
+   "econ": 0.238,
+   "race": 0.26,
+   "foreign": -0.809,
+   "culture": -0.618
+  },
+  "stance": 0.397,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fe",
+  "name": "Jasper S. Granger",
+  "born": 1883,
+  "state": "MO",
+  "religion": "protestant",
+  "traits": [
+   "vindictive"
+  ],
+  "bio": "50-year-old businessman from Kansas City, Missouri. Chaired the state party committee. In the the governor's mansion since 1928. Keeps a hunting dog in his office.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.508,
+   "race": -0.152,
+   "foreign": 0.656,
+   "culture": 0.283
+  },
+  "stance": 0.216,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0ff",
+  "name": "Percival Halstead",
+  "born": 1876,
+  "state": "MT",
+  "religion": "protestant",
+  "traits": [
+   "pious"
+  ],
+  "bio": "57-year-old businessman from Billings, Montana. Served as lieutenant governor. In the the governor's mansion since 1928. A teetotaler who keeps a well-stocked cabinet for guests.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.141,
+   "race": -0.272,
+   "foreign": 0.074,
+   "culture": -0.079
+  },
+  "stance": 0.254,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fg",
+  "name": "Tolbert Cathcart",
+  "born": 1880,
+  "state": "NE",
+  "religion": "protestant",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "53-year-old farmer from Omaha, Nebraska. Chaired the state party committee. In the the governor's mansion since 1928. A teetotaler who keeps a well-stocked cabinet for guests.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.274,
+   "race": -0.536,
+   "foreign": 0.641,
+   "culture": -0.091
+  },
+  "stance": -0.288,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fh",
+  "name": "Wilbur B. Hadley",
+  "born": 1877,
+  "state": "NV",
+  "religion": "protestant",
+  "traits": [
+   "ambitious"
+  ],
+  "bio": "56-year-old businessman from Reno, Nevada. Sat on the state supreme court. Swept into the the governor's mansion in the 1932 landslide. Has never missed a roll call.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.433,
+   "race": -0.119,
+   "foreign": 0.231,
+   "culture": -0.364
+  },
+  "stance": 0.042,
+  "termEnds": 1936
+ },
+ {
+  "id": "g0fi",
+  "name": "Herman Hagedorn",
+  "born": 1893,
+  "state": "NH",
+  "religion": "protestant",
+  "traits": [
+   "corrupt"
+  ],
+  "bio": "40-year-old newspaper publisher from Manchester, New Hampshire. Was county prosecutor for six years. In the the governor's mansion since 1930. Lost his savings when the local bank failed in 1931.",
+  "party": "D",
+  "ideal": {
+   "econ": 0.001,
+   "race": -0.226,
+   "foreign": 0.309,
+   "culture": 0.724
+  },
+  "stance": 0.041,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fj",
+  "name": "August J. Eberhardt",
+  "born": 1883,
+  "state": "NJ",
+  "religion": "protestant",
+  "traits": [
+   "independent"
+  ],
+  "bio": "50-year-old newspaper publisher from Trenton, New Jersey. Was city attorney of Trenton. In the the governor's mansion since 1928. Rarely speaks on the floor but never forgets a slight.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.218,
+   "race": -0.534,
+   "foreign": 0.104,
+   "culture": 1
+  },
+  "stance": 0.004,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fk",
+  "name": "Manuel Vigil",
+  "born": 1874,
+  "state": "NM",
+  "religion": "catholic",
+  "traits": [
+   "vain"
+  ],
+  "bio": "59-year-old businessman from Santa Fe, New Mexico. Served as mayor of Santa Fe. In the the governor's mansion since 1928. Owes his seat to the local organization and knows it.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.205,
+   "race": -0.226,
+   "foreign": 0.011,
+   "culture": 0.473
+  },
+  "stance": 0.43,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fl",
+  "name": "Thaddeus T. Reinhold",
+  "born": 1881,
+  "state": "NY",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "52-year-old newspaper publisher from Utica, New York. Was city attorney of Utica. In the the governor's mansion since 1928. Known for marathon speeches and a pocket Bible.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.176,
+   "race": -0.017,
+   "foreign": -0.256,
+   "culture": 1
+  },
+  "stance": 0.35,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fm",
+  "name": "Pleasant S. Haney",
+  "born": 1879,
+  "state": "NC",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "54-year-old businessman from Raleigh, North Carolina. Organized the Raleigh farmers' cooperative. Swept into the the governor's mansion in the 1932 landslide. Reads the Congressional Record cover to cover.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.356,
+   "race": 0.53,
+   "foreign": 0.077,
+   "culture": -0.694
+  },
+  "stance": 0.352,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fn",
+  "name": "Haakon Rasmussen",
+  "born": 1875,
+  "state": "ND",
+  "religion": "protestant",
+  "traits": [
+   "dealmaker"
+  ],
+  "bio": "58-year-old newspaper publisher from Bismarck, North Dakota. Sat on the state supreme court. In the the governor's mansion since 1928. Owes his seat to the local organization and knows it.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.293,
+   "race": -0.08,
+   "foreign": 0.525,
+   "culture": -0.451
+  },
+  "stance": 0.246,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fo",
+  "name": "Otto Kessler",
+  "born": 1888,
+  "state": "OH",
+  "religion": "protestant",
+  "traits": [
+   "pious"
+  ],
+  "bio": "45-year-old businessman from Youngstown, Ohio. Served two terms in the state legislature. In the the governor's mansion since 1928. Answers every letter from home by hand.",
+  "party": "D",
+  "ideal": {
+   "econ": 0.023,
+   "race": 0.263,
+   "foreign": 0.63,
+   "culture": 0.755
+  },
+  "stance": 0.289,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fp",
+  "name": "Gustav Y. Gerlach",
+  "born": 1881,
+  "state": "OK",
+  "religion": "catholic",
+  "traits": [
+   "vindictive"
+  ],
+  "bio": "52-year-old newspaper publisher from Tulsa, Oklahoma. Served as lieutenant governor. In the the governor's mansion since 1930. Lost his savings when the local bank failed in 1931.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.308,
+   "race": -0.285,
+   "foreign": 0.945,
+   "culture": -0.32
+  },
+  "stance": -0.187,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fq",
+  "name": "Percival Brewster",
+  "born": 1874,
+  "state": "OR",
+  "religion": "protestant",
+  "traits": [
+   "drinker"
+  ],
+  "bio": "59-year-old farmer from Portland, Oregon. Served as mayor of Portland. Swept into the the governor's mansion in the 1932 landslide. Keeps a hunting dog in his office.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.372,
+   "race": -0.068,
+   "foreign": 0.332,
+   "culture": 0.025
+  },
+  "stance": -0.263,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fr",
+  "name": "Stanislaus Novak",
+  "born": 1884,
+  "state": "PA",
+  "religion": "catholic",
+  "traits": [
+   "corrupt"
+  ],
+  "bio": "49-year-old businessman from Scranton, Pennsylvania. Served in France with the American Expeditionary Forces. In the the governor's mansion since 1930. Known for marathon speeches and a pocket Bible.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.479,
+   "race": -0.303,
+   "foreign": 0.233,
+   "culture": 0.791
+  },
+  "stance": -0.358,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fs",
+  "name": "Marcus X. Hanrahan",
+  "born": 1895,
+  "state": "RI",
+  "religion": "catholic",
+  "traits": [
+   "dealmaker"
+  ],
+  "bio": "38-year-old businessman from Pawtucket, Rhode Island. Served in France with the American Expeditionary Forces. In the the governor's mansion since 1930. Plays poker with half the delegation.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.282,
+   "race": -0.543,
+   "foreign": 0.168,
+   "culture": 1
+  },
+  "stance": -0.205,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0ft",
+  "name": "Theodore I. McKee",
+  "born": 1886,
+  "state": "SC",
+  "religion": "protestant",
+  "traits": [
+   "corrupt"
+  ],
+  "bio": "47-year-old lawyer from Charleston, South Carolina. Ran the state highway commission. Swept into the the governor's mansion in the 1932 landslide. Answers every letter from home by hand.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.329,
+   "race": 0.748,
+   "foreign": 0.531,
+   "culture": -0.686
+  },
+  "stance": 0.49,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fu",
+  "name": "Sven Aasen",
+  "born": 1881,
+  "state": "SD",
+  "religion": "protestant",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "52-year-old newspaper publisher from Sioux Falls, South Dakota. Chaired the state party committee. In the the governor's mansion since 1930. Owes his seat to the local organization and knows it.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.246,
+   "race": -0.149,
+   "foreign": 0.62,
+   "culture": -0.511
+  },
+  "stance": 0.59,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fv",
+  "name": "Forrest W. Cantrell",
+  "born": 1874,
+  "state": "TN",
+  "religion": "protestant",
+  "traits": [
+   "honest"
+  ],
+  "bio": "59-year-old farmer from Chattanooga, Tennessee. Chaired the state party committee. In the the governor's mansion since 1930. Keeps a hunting dog in his office.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.214,
+   "race": 0.551,
+   "foreign": 0.305,
+   "culture": -0.628
+  },
+  "stance": -0.434,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fw",
+  "name": "Willard Harcourt",
+  "born": 1886,
+  "state": "TX",
+  "religion": "protestant",
+  "traits": [
+   "stubborn"
+  ],
+  "bio": "47-year-old farmer from Austin, Texas. Chaired the state party committee. In the the governor's mansion since 1930. A teetotaler who keeps a well-stocked cabinet for guests.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.091,
+   "race": 0.625,
+   "foreign": -0.007,
+   "culture": -0.154
+  },
+  "stance": 0.476,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fx",
+  "name": "Grover C. Kendall",
+  "born": 1880,
+  "state": "UT",
+  "religion": "protestant",
+  "traits": [
+   "ambitious"
+  ],
+  "bio": "53-year-old lawyer from Salt Lake City, Utah. Served as mayor of Salt Lake City. In the the governor's mansion since 1928. Survived a bruising primary by fewer than 400 votes.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.141,
+   "race": -0.408,
+   "foreign": 0.826,
+   "culture": 0.196
+  },
+  "stance": -0.166,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fy",
+  "name": "Vito R. Caruso",
+  "born": 1873,
+  "state": "VT",
+  "religion": "catholic",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "60-year-old newspaper publisher from Montpelier, Vermont. Served two terms in the state legislature. In the the governor's mansion since 1928. Reads the Congressional Record cover to cover.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.35,
+   "race": 0.06,
+   "foreign": 0.14,
+   "culture": 0.173
+  },
+  "stance": 0.265,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0fz",
+  "name": "Oliver Starkweather",
+  "born": 1878,
+  "state": "VA",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "55-year-old farmer from Richmond, Virginia. Organized the Richmond farmers' cooperative. Swept into the the governor's mansion in the 1932 landslide. Answers every letter from home by hand.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.266,
+   "race": 0.677,
+   "foreign": 0.076,
+   "culture": 0.005
+  },
+  "stance": 0.398,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0g0",
+  "name": "Everett Claiborne",
+  "born": 1880,
+  "state": "WA",
+  "religion": "protestant",
+  "traits": [
+   "loyal"
+  ],
+  "bio": "53-year-old newspaper publisher from Seattle, Washington. Served as mayor of Seattle. In the the governor's mansion since 1930. Has never missed a roll call.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.001,
+   "race": 0.139,
+   "foreign": 0.187,
+   "culture": 0.128
+  },
+  "stance": 0.257,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0g1",
+  "name": "Harold Faulkner",
+  "born": 1876,
+  "state": "WV",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "57-year-old businessman from Charleston, West Virginia. Led the state bar association. In the the governor's mansion since 1928. Reads the Congressional Record cover to cover.",
+  "party": "R",
+  "ideal": {
+   "econ": 0.519,
+   "race": 0.3,
+   "foreign": 0.06,
+   "culture": -0.631
+  },
+  "stance": -0.13,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0g2",
+  "name": "Stanislaus Kaminski",
+  "born": 1887,
+  "state": "WI",
+  "religion": "catholic",
+  "traits": [
+   "vain"
+  ],
+  "bio": "46-year-old newspaper publisher from Green Bay, Wisconsin. Was city attorney of Green Bay. In the the governor's mansion since 1928. Survived a bruising primary by fewer than 400 votes.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.129,
+   "race": -0.46,
+   "foreign": 0.7,
+   "culture": 0.688
+  },
+  "stance": 0.373,
+  "termEnds": 1934
+ },
+ {
+  "id": "g0g3",
+  "name": "Horace H. Kendall",
+  "born": 1888,
+  "state": "WY",
+  "religion": "protestant",
+  "traits": [
+   "orator"
+  ],
+  "bio": "45-year-old businessman from Casper, Wyoming. Ran the state highway commission. Swept into the the governor's mansion in the 1932 landslide. Famous for his white linen suits.",
+  "party": "D",
+  "ideal": {
+   "econ": -0.137,
+   "race": -0.408,
+   "foreign": 0.52,
+   "culture": -0.213
+  },
+  "stance": 0.476,
+  "termEnds": 1934
+ }
+]

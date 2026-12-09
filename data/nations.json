@@ -1,0 +1,20 @@
+[
+  { "id": "uk", "name": "Great Britain", "regime": "Parliamentary monarchy and empire", "trade": 0.24, "relation": 0.35,
+    "note": "Off gold since 1931 and behind imperial tariff walls. Wants a currency agreement and the war debts forgiven." },
+  { "id": "france", "name": "France", "regime": "Republic", "trade": 0.08, "relation": 0.2,
+    "note": "Head of the gold bloc and anxious about Germany. Has stopped paying its war debts." },
+  { "id": "germany", "name": "Germany", "regime": "New nationalist dictatorship", "trade": 0.1, "relation": 0.0,
+    "note": "A new chancellor took power in January and is dismantling the republic. Owes American bondholders millions." },
+  { "id": "italy", "name": "Italy", "regime": "Fascist dictatorship", "trade": 0.04, "relation": 0.1,
+    "note": "Ruled by a dictator for a decade. Admired by some American businessmen for its trains and its order." },
+  { "id": "japan", "name": "Japan", "regime": "Imperial government under military pressure", "trade": 0.1, "relation": -0.1,
+    "note": "Occupied Manchuria in 1931 and is leaving the League of Nations. A major buyer of American cotton and scrap iron." },
+  { "id": "ussr", "name": "Soviet Union", "regime": "Communist dictatorship", "trade": 0.02, "relation": -0.3,
+    "note": "Not recognized by the United States since the revolution. Says it would buy American machinery on credit." },
+  { "id": "china", "name": "China", "regime": "Nationalist government, divided country", "trade": 0.03, "relation": 0.2,
+    "note": "Fighting Japanese encroachment in the north and communist rebels in the south." },
+  { "id": "canada", "name": "Canada", "regime": "Dominion", "trade": 0.17, "relation": 0.5,
+    "note": "America's largest single customer, and resentful of the tariff wall of 1930." },
+  { "id": "latam", "name": "Latin America", "regime": "Twenty republics", "trade": 0.22, "relation": -0.1,
+    "note": "Bitter over a generation of Marine landings in the Caribbean and Central America." }
+]

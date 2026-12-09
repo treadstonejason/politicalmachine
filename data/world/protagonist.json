@@ -1,0 +1,25 @@
+{
+ "name": "Elias Hartwell Vance",
+ "nickname": "Eli",
+ "born": 1880,
+ "homeState": "OH",
+ "ideal": {
+  "econ": -0.15,
+  "race": 0.1,
+  "foreign": 0,
+  "culture": 0.3
+ },
+ "capital": 60,
+ "programName": "the Recovery Program",
+ "traits": [
+  "orator",
+  "dealmaker"
+ ],
+ "lastFiresideWeek": -99,
+ "bio": "Son of a harness-maker in Carthage Falls, a river town in the Muskingum valley. Left school at fourteen, read law at night in the county courthouse, and made his name as a county prosecutor who took a coal operator to trial over a mine fire. State senator, then governor of Ohio from 1929, he met the crash with relief programs paid for on credit and a cheerful refusal to admit things were as bad as they were. Talks in harness-shop parables. Never lost an election, and never quite believes he deserves to have won one.",
+ "spouse": {
+  "name": "Harriet Ames Vance",
+  "born": 1884,
+  "bio": "Daughter of a Welsh steel puddler and union man from Youngstown. A court reporter at nineteen and a labor reporter at twenty-two, she met Eli covering his mine-fire prosecution and married him two years later. She ran every campaign he ever won. More radical than her husband, sharper with a sentence, and better at remembering who owes what to whom. She has her own network of women's clubs, union auxiliaries and Black church congregations across Ohio, and no intention of spending four years pouring tea."
+ }
+}
