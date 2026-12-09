@@ -30,6 +30,9 @@ npm run gen:world           # (canon exists; refuses without --force)
 Voteview raw data (git-ignored) is downloaded with:
 `https://voteview.com/static/data/out/{members,rollcalls,votes}/HS073_{members,rollcalls,votes}.csv` into `data/raw/`.
 
+## Deploy
+Live at **https://treadstonejason.github.io/politicalmachine/** (public repo github.com/treadstonejason/politicalmachine). Every push to `main` runs `.github/workflows/pages.yml`: `npm ci` → `npm test` → `npm run build` → GitHub Pages. `vite.config.ts` uses `base: "./"` so the build works under `/politicalmachine/`. The `gh` CLI is at `C:/Program Files/GitHub CLI/gh.exe` (may not be on the bash PATH). The reference game, `maxresdefault.jpg` and `data/raw/` are git-ignored and must never be committed.
+
 ## Architecture
 ```
 data/                 static content (zod-validated in src/sim/core/content.ts)
